@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinthia Libertad Talledo | Analista de Experiencia del Cliente &amp; Datos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #fafaf9;
+      --surface-color: #ffffff;
+      --text-primary: #18181b;
+      --text-secondary: #52525b;
+      --accent: #e11d48;
+      --accent-soft: #ffe4e6;
+      --accent-hover: #be123c;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --border: #e4e4e7;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    .hero-brand {
+      position: relative;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-name {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #c7d2fe;
+      text-align: left;
+    }
+
+    .hero-id {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 0.75rem;
+      padding-right: 54px;
+    }
+
+    .avatar,
+    .avatar-fallback {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #c7d2fe;
+      flex-shrink: 0;
+    }
+
+    .avatar {
+      object-fit: cover;
+      object-position: center 20%;
+      background-color: #1e1b4b;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .avatar-fallback {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background-color: #312e81;
+      color: #c7d2fe;
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    .hero-title {
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 4.8vw, 2.85rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: #ffffff;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f0c1b 0%, #1e1b4b 100%);
+      color: #ffffff;
+      padding: 0 0 7rem 0;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .ticker-full-wrap {
+      width: 100%;
+      background-color: rgba(192, 38, 211, 0.16);
+      border-top: 1px solid rgba(192, 38, 211, 0.45);
+      border-bottom: 1px solid rgba(192, 38, 211, 0.45);
+      padding: 0.65rem 0;
+      margin-bottom: 3rem;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: ticker-scroll 24s linear infinite;
+    }
+
+    .ticker-full-wrap:hover .ticker-track { animation-play-state: paused; }
+
+    .ticker-item {
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 600;
+      font-style: italic;
+      letter-spacing: 0.03em;
+      color: #d896e8;
+      padding-right: 2rem;
+    }
+
+    @keyframes ticker-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    header p.subtitle {
+      max-width: 740px;
+      margin: 0 auto 2.5rem;
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      font-weight: 300;
+    }
+
+    .hero-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background-color: #d896e8;
+      border-color: #d896e8;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      background-color: #c879dc;
+      border-color: #c879dc;
+      color: #ffffff;
+      transform: translateY(0);
+    }
+
+    main { padding: 3rem 1.5rem 5rem; }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-top: -6rem;
+      margin-bottom: 3.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .kpi-card {
+      background-color: var(--surface-color);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .kpi-number {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #3730a3;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-label {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .section-header { margin-bottom: 2rem; }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .cases-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .case-card {
+      background-color: var(--surface-color);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .case-card:hover,
+    .kpi-card:hover {
+      border-color: #c7d2fe;
+      box-shadow: 0 0 0 3px #c7d2fe, var(--shadow-hover);
+    }
+
+    .case-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .case-category {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #3730a3;
+      background-color: #e0e7ff;
+      padding: 0.25rem 0.75rem;
+      border-radius: 6px;
+    }
+
+    .impact-pill {
+      background-color: var(--success-bg);
+      color: var(--success-text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+    }
+
+    .case-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    .case-summary {
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      font-size: 0.98rem;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tech-tag {
+      background-color: #f1f5f9;
+      color: #334155;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+    }
+
+    details {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+    }
+
+    summary {
+      font-weight: 600;
+      color: #3730a3;
+      cursor: pointer;
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "↓";
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after { transform: rotate(180deg); }
+
+    .case-details-body {
+      margin-top: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+
+    .detail-block h4 {
+      color: var(--text-primary);
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .detail-block ul { padding-left: 1.25rem; }
+    .detail-block li { margin-bottom: 0.45rem; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    .gallery-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background-color: #fafaf9;
+      padding: 0.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #e4e4e7;
+      background-color: #ffffff;
+    }
+
+    .gallery-caption {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .gallery-note {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .pending-box {
+      background-color: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .evidence-link {
+      display: inline-block;
+      margin-top: 0.6rem;
+      color: #3730a3;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .evidence-link:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      background-color: var(--surface-color);
+    }
+
+    @media (max-width: 640px) {
+      .kpi-strip { margin-top: -4rem; }
+      .case-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="ticker-full-wrap">
+      <div class="ticker-track">
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="hero-brand">
+        <div class="hero-id">
+          <span class="hero-name">Cinthia Libertad Talledo</span>
+          <img class="avatar" src="https://ctalledosa.github.io/Portafolio/foto-perfil.jpg?v=2" alt="Foto de Cinthia Libertad Talledo"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <span class="avatar-fallback" aria-hidden="true">CT</span>
+        </div>
+        <h1 class="hero-title">Analista de Experiencia del Cliente &amp; Datos</h1>
+      </div>
+      <p class="subtitle">
+        Enfoque en análisis de datos operativos, diseño de tableros de gestión en Power BI y Excel avanzado, mejora de journeys y generación de insights accionables para canales, reclamos, indicadores de experiencia y toma de decisiones.
+      </p>
+      <div class="hero-links">
+        <a href="#casos" class="btn">Ver Casos de Estudio</a>
+        <a href="https://www.linkedin.com/in/libertadtalledo/" target="_blank" class="btn">LinkedIn</a>
+        <a href="https://github.com/ctalledosa" target="_blank" class="btn">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-strip">
+      <div class="kpi-card">
+        <span class="kpi-number">25+</span>
+        <span class="kpi-label">Sedes y centros operativos monitoreados en BI</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-number">-95%</span>
+        <span class="kpi-label">Reducción de tiempo en validación de datos</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-number">SQL · BI · Excel</span>
+        <span class="kpi-label">Modelado, tableros de gestión y reportes</span>
+      </div>
+    </section>
+
+    <section id="casos">
+      <div class="section-header">
+        <h2>Casos Orientados a Datos, Gestión y Experiencia</h2>
+        <p>Evidencias de consolidación de información multisede, tableros ejecutivos, reglas automatizadas y análisis de fricción operativa aplicables a gestión de reclamos, NPS, canales y journeys.</p>
+      </div>
+
+      <div class="cases-grid">
+
+        <!-- CASO 1: CONTROL PRESUPUESTAL Y GASTOS (IMÁGENES 1 A 5 + 6) -->
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-category">Tableros de Gestión · BI &amp; Excel</span>
+            <span class="impact-pill">Reportes de gestión multisede</span>
+          </div>
+          <h3>Modelado y Tableros de Gestión para Control Presupuestal y Gastos</h3>
+          <p class="case-summary">
+            Consolidación de información multi-fuente y construcción de reportes interactivos en Excel y Power BI para monitorear variaciones, centros operativos y tipos de servicio, facilitando el seguimiento ejecutivo y la detección de desvíos.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Power BI</span>
+            <span class="tech-tag">Excel Avanzado</span>
+            <span class="tech-tag">Tableros de Gestión</span>
+            <span class="tech-tag">Análisis de Variaciones</span>
+          </div>
+
+          <details open>
+            <summary>Ver detalle y capturas de los reportes de gestión (Imágenes 1 a 5)</summary>
+            <div class="case-details-body">
+              <div class="detail-block">
+                <h4>Conexión con Experiencia del Cliente y Gestión de Datos</h4>
+                <p>
+                  La misma disciplina de estructurar bases de datos dispersas, calcular variaciones periódicas y construir tableros claros para áreas usuarias aplica directamente al seguimiento de <strong>reclamos, NPS, tiempos de atención por canal y reportes de gestión/normativos</strong>, permitiendo que canales y áreas de soporte actúen sobre desvíos concretos.
+                </p>
+              </div>
+
+              <div class="detail-block">
+                <h4>Capturas de Reportes de Gestión</h4>
+                <div class="gallery-grid">
+                  <div class="gallery-item">
+                    <img src="img/1. Dash en Excel.PNG" alt="1. Dash en Excel - Reporte actualizado de gastos y personal">
+                    <span class="gallery-caption">1. Dashboard en Excel</span>
+                    <span class="gallery-note">Vista ejecutiva de variaciones, participación por centro operativo y evolución mensual.</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="img/2. Comparativo en Excel.PNG" alt="2. Comparativo en Excel - Comparativo interanual con segmentadores">
+                    <span class="gallery-caption">2. Comparativo en Excel</span>
+                    <span class="gallery-note">Análisis comparativo por periodo, cliente, servicio y centro operativo.</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="img/3. Gastos.PNG" alt="3. Reporte de Gestión en Power BI - Gastos y contribución">
+                    <span class="gallery-caption">3. Reporte de Gestión (Gastos - Power BI)</span>
+                    <span class="gallery-note">Segmentación dinámica por periodo, cliente, servicio y centro operativo.</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="img/4. Variación de Gastos.PNG" alt="4. Variación de Gastos en Power BI">
+                    <span class="gallery-caption">4. Variación de Gastos (Power BI)</span>
+                    <span class="gallery-note">Seguimiento de variaciones porcentuales y montos comparativos por concepto.</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="img/5. Personal.PNG" alt="5. Reporte de Gestión de Personal en Power BI">
+                    <span class="gallery-caption">5. Gestión de Personal y Nómina (Power BI)</span>
+                    <span class="gallery-note">Indicadores de dotación, distribución y evolución por sede y tipo de servicio.</span>
+                  </div>
+                </div>
+                <p class="evidence-link">
+                  Nota: La imagen <em>6. Prefacturas.PNG</em> fue recibida en el adjunto; puedes integrarla en una pestaña o bloque adicional de detalle financiero/normativo si deseas mostrar el desglose de conceptos.
+                </p>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <!-- CASO 2: COMPENSACIÓN VARIABLE (IMÁGENES 7 A 10 PENDIENTES DE ADJUNTAR) -->
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-category">Analítica de Métricas &amp; Reglas</span>
+            <span class="impact-pill">Cálculo automatizado y trazable</span>
+          </div>
+          <h3>Sistema Automatizado de Cálculo de Compensación Variable</h3>
+          <p class="case-summary">
+            Automatización de reglas de cálculo y cruce de indicadores individuales y por punto de venta, asegurando consistencia en métricas y trazabilidad de resultados.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Modelado de Reglas</span>
+            <span class="tech-tag">Excel Avanzado</span>
+            <span class="tech-tag">Gobierno de KPIs</span>
+          </div>
+
+          <details>
+            <summary>Ver estado de evidencias (Imágenes 7 a 10)</summary>
+            <div class="case-details-body">
+              <div class="pending-box">
+                Las imágenes de la <strong>7 a la 10</strong> no llegaron adjuntas en este envío. Cuando las envíes, puedes guardarlas en <code>img/</code> y agregar sus etiquetas <code>&lt;img src="img/..."&gt;</code> dentro de este bloque.
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <!-- CASO 3: GEOLOCALIZACIÓN (IMÁGENES 11 A 15 Y VIDEO PENDIENTES DE ADJUNTAR) -->
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-category">Calidad de Datos &amp; Journeys en Campo</span>
+            <span class="impact-pill">-95% tiempo de validación</span>
+          </div>
+          <h3>Automatización de Validación de Geolocalización y Trazabilidad Operativa</h3>
+          <p class="case-summary">
+            Estandarización de registros y validación automatizada de coordenadas frente a bases maestras para reducir reprocesos y mejorar la confiabilidad de la información operativa.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Calidad de Datos</span>
+            <span class="tech-tag">Automatización</span>
+            <span class="tech-tag">Trazabilidad Operativa</span>
+          </div>
+
+          <details>
+            <summary>Ver estado de evidencias (Imágenes 11 a 15 y video)</summary>
+            <div class="case-details-body">
+              <div class="pending-box">
+                Las imágenes de la <strong>11 a la 15</strong> y el archivo de <strong>video</strong> no llegaron adjuntos en este envío. Una vez que los compartas, puedes subirlos a tu repositorio y enlazarlos aquí.
+              </div>
+            </div>
+          </details>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Cinthia Libertad Talledo • Portafolio Analista de Experiencia del Cliente &amp; Datos</p>
+    </div>
+  </footer>
+
+</body>
+</html>
