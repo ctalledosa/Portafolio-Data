@@ -63,7 +63,7 @@
 
     .avatar {
       object-fit: cover;
-      object-position: center 20%;
+      object-position: center center;
       background-color: #1e1b4b;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
@@ -330,8 +330,9 @@
 
     .gallery-item img {
       width: 100%;
-      height: 185px;
-      object-fit: cover;
+      height: auto;
+      max-height: 220px;
+      object-fit: contain;
       border-radius: 6px;
       border: 1px solid #e4e4e7;
       background-color: #ffffff;
@@ -401,7 +402,8 @@
       <div class="hero-brand">
         <div class="hero-id">
           <span class="hero-name">Cinthia Libertad Talledo</span>
-          <img class="avatar" src="https://ctalledosa.github.io/Portafolio/foto-perfil.jpg?v=2" alt="Foto de Cinthia Libertad Talledo"
+          <!-- Foto integrada y ajustada -->
+          <img class="avatar" src="Foto actual.jpg" alt="Foto de Cinthia Libertad Talledo"
                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
           <span class="avatar-fallback" aria-hidden="true">CT</span>
         </div>
@@ -442,134 +444,143 @@
 
       <div class="cases-grid">
 
-        <!-- CASO 1: CONTROL PRESUPUESTAL Y GASTOS (IMÁGENES 1 A 6) -->
+        <!-- CASO 1: CREACIÓN DE REPORTES DE GESTIÓN -->
         <article class="case-card">
           <div class="case-top">
             <span class="case-category">Reportes de Gestión · Excel &amp; Power BI</span>
-            <span class="impact-pill">Control presupuestal y variaciones</span>
+            <span class="impact-pill">Análisis y optimización de gastos</span>
           </div>
-          <h3>Control Presupuestal y Gastos</h3>
+          <h3>CASO DE USO N°1: Creación de Reportes de Gestión</h3>
           <p class="case-summary">
-            Consolidación de información multi-fuente y desarrollo de tableros de gestión en Excel y Power BI para analizar gastos, variaciones interanuales, dotación, prefacturas y distribución por centro operativo.
+            Implementación de un proceso integral (Excel y Power BI) para procesar datos de facturación de 25 centros operativos y 1 embotelladora desde 2021, facilitando el control presupuestal y la toma de decisiones gerenciales.
           </p>
           <div class="tech-stack">
             <span class="tech-tag">Excel Avanzado</span>
-            <span class="tech-tag">Power BI</span>
-            <span class="tech-tag">Reportes de Gestión</span>
-            <span class="tech-tag">Análisis de Variaciones</span>
+            <span class="tech-tag">Power BI Pro</span>
+            <span class="tech-tag">Modelado de Datos</span>
+            <span class="tech-tag">Control Presupuestal</span>
           </div>
 
           <details open>
-            <summary>Ver capturas del caso (Reportes de Gestión)</summary>
+            <summary>Ver detalles y capturas del caso</summary>
             <div class="case-details-body">
               <div class="detail-block">
-                <h4>Aplicación a Experiencia del Cliente y Datos</h4>
-                <p>
-                  El modelado de bases operativas, seguimiento de variaciones periódicas y entrega de tableros ejecutivos a áreas internas se traslada directamente a la gestión de <strong>reclamos, NPS, indicadores por canal y reportes de gestión/normativos</strong> para detectar desvíos y oportunidades de mejora en el journey.
-                </p>
+                <h4>Resumen del Proceso y Solución</h4>
+                <ul>
+                  <li><strong>Preparación en Excel:</strong> Recopilación, limpieza y consolidación de archivos digitales de múltiples fuentes. Diseño de un tablero preliminar para definir KPIs con usuarios.</li>
+                  <li><strong>Power BI:</strong> Importación, modelado de relaciones y desarrollo de visualizaciones ejecutivas (barras, líneas, matrices).</li>
+                  <li><strong>Gestión y Licenciamiento:</strong> Gestión de licencias Pro con Compras y soporte de TI para compartir reportes de alto impacto con gerencias.</li>
+                </ul>
               </div>
               <div class="gallery-grid">
                 <div class="gallery-item">
                   <img src="1. Dash en Excel.PNG" alt="1. Dash en Excel">
-                  <span class="gallery-caption">1. Dash en Excel</span>
+                  <span class="gallery-caption">1.1 Tablero Preliminar en Excel</span>
                 </div>
                 <div class="gallery-item">
                   <img src="2. Comparativo en Excel.PNG" alt="2. Comparativo en Excel">
-                  <span class="gallery-caption">2. Comparativo en Excel</span>
+                  <span class="gallery-caption">1.2 Comparativo en Excel</span>
                 </div>
                 <div class="gallery-item">
                   <img src="3. Gastos.PNG" alt="3. Gastos">
-                  <span class="gallery-caption">3. Gastos (Power BI)</span>
+                  <span class="gallery-caption">1.3 Reporte de Gastos (Power BI)</span>
                 </div>
                 <div class="gallery-item">
                   <img src="4. Variación de Gastos.PNG" alt="4. Variación de Gastos">
-                  <span class="gallery-caption">4. Variación de Gastos (Power BI)</span>
+                  <span class="gallery-caption">1.4 Variación de Gastos (Power BI)</span>
                 </div>
                 <div class="gallery-item">
                   <img src="5. Personal.PNG" alt="5. Personal">
-                  <span class="gallery-caption">5. Personal (Power BI)</span>
+                  <span class="gallery-caption">1.5 Personal (Power BI)</span>
                 </div>
                 <div class="gallery-item">
                   <img src="6. Prefacturas.PNG" alt="6. Prefacturas">
-                  <span class="gallery-caption">6. Prefacturas (Power BI)</span>
+                  <span class="gallery-caption">1.6 Prefacturas (Power BI)</span>
                 </div>
               </div>
             </div>
           </details>
         </article>
 
-        <!-- CASO 2: COMPENSACIÓN VARIABLE (IMÁGENES 7 A 10) -->
+        <!-- CASO 2: CREACIÓN DE PLANTILLAS DE PAGO VARIABLE -->
         <article class="case-card">
           <div class="case-top">
             <span class="case-category">Reglas de Cálculo · Automatización</span>
-            <span class="impact-pill">Cálculo automatizado</span>
+            <span class="impact-pill">Cálculo automatizado sin errores</span>
           </div>
-          <h3>Sistema Automatizado de Cálculo de Compensación Variable</h3>
+          <h3>CASO DE USO N°2: Creación de Plantillas de Pago Variable</h3>
           <p class="case-summary">
-            Estructuración de bases y automatización de reglas de cálculo mediante tablas dinámicas y fórmulas avanzadas para evaluar indicadores individuales y por punto de venta con trazabilidad.
+            Diseño de un nuevo sistema automatizado para calcular las variables de colaboradores del canal moderno ante cambios en sus escalas de pago e indicadores de desempeño (individual y por tienda).
           </p>
           <div class="tech-stack">
             <span class="tech-tag">Excel Avanzado</span>
             <span class="tech-tag">Tablas Dinámicas</span>
+            <span class="tech-tag">Fórmulas Complejas</span>
             <span class="tech-tag">Automatización</span>
-            <span class="tech-tag">Gobierno de KPIs</span>
           </div>
 
           <details open>
-            <summary>Ver capturas del caso</summary>
+            <summary>Ver detalles y capturas del caso</summary>
             <div class="case-details-body">
+              <div class="detail-block">
+                <h4>Estructura de las Plantillas</h4>
+                <ul>
+                  <li><strong>Plantilla 1 (Rendimiento Individual):</strong> Cálculo del porcentaje de cumplimiento por colaborador mediante fórmulas y tablas dinámicas vinculadas a la escala de pago.</li>
+                  <li><strong>Plantilla 2 (Cumplimiento por Tienda):</strong> Filtrado y limpieza de datos para determinar el cumplimiento general de las tiendas activas del canal moderno.</li>
+                  <li><strong>Plantilla Final:</strong> Consolidación integrada que evalúa el desempeño individual y el de la tienda para un pago transparente y eficiente.</li>
+                </ul>
+              </div>
               <div class="gallery-grid">
                 <div class="gallery-item">
                   <img src="7. Tablas Dinámicas.PNG" alt="7. Tablas Dinámicas">
-                  <span class="gallery-caption">7. Tablas Dinámicas</span>
+                  <span class="gallery-caption">2.1 Tablas Dinámicas (Colaborador)</span>
                 </div>
                 <div class="gallery-item">
                   <img src="8.PNG" alt="8.PNG">
-                  <span class="gallery-caption">8. Estructura y Reglas de Cálculo</span>
+                  <span class="gallery-caption">2.2 Fórmulas de Pago Individual</span>
                 </div>
                 <div class="gallery-item">
                   <img src="9.PNG" alt="9.PNG">
-                  <span class="gallery-caption">9. Consolidado de Indicadores</span>
+                  <span class="gallery-caption">2.3 Cumplimiento por Tienda</span>
                 </div>
                 <div class="gallery-item">
                   <img src="10.PNG" alt="10.PNG">
-                  <span class="gallery-caption">10. Resultado y Control de Calidad</span>
+                  <span class="gallery-caption">2.4 Plantilla Final Consolidada</span>
                 </div>
               </div>
             </div>
           </details>
         </article>
 
-        <!-- CASO 3: GEOLOCALIZACIÓN (IMÁGENES 11 A 15 + VIDEO) -->
+        <!-- CASO 3: AUTOMATIZACIÓN DE GEOLOCALIZACIÓN -->
         <article class="case-card">
           <div class="case-top">
             <span class="case-category">Calidad de Datos · Operación en Campo</span>
-            <span class="impact-pill">-95% tiempo de validación</span>
+            <span class="impact-pill">-95% tiempo de análisis (2h a 6min)</span>
           </div>
-          <h3>Geolocalización y Trazabilidad Operativa</h3>
+          <h3>CASO DE USO N°3: Automatización de Geolocalización de Visitas</h3>
           <p class="case-summary">
-            Estandarización de registros y validación automatizada de coordenadas frente a bases maestras para reducir reprocesos y garantizar la confiabilidad de la información operativa.
+            Desarrollo de fórmulas y macros en Excel para automatizar la verificación de coordenadas de visitas de gestores frente a las ubicaciones maestras de las tiendas del canal moderno.
           </p>
           <div class="tech-stack">
-            <span class="tech-tag">Calidad de Datos</span>
+            <span class="tech-tag">Macros VBA / Fórmulas</span>
             <span class="tech-tag">Geolocalización</span>
-            <span class="tech-tag">Automatización</span>
-            <span class="tech-tag">Trazabilidad</span>
+            <span class="tech-tag">Optimización de Procesos</span>
           </div>
 
           <details open>
             <summary>Ver capturas y video demostrativo del caso</summary>
             <div class="case-details-body">
               <div class="detail-block">
-                <h4>Video demostrativo del flujo de geolocalización</h4>
+                <h4>Video demostrativo del flujo automatizado</h4>
                 <div class="video-wrap">
                   <iframe
-                    src="https://drive.google.com/file/d/1HNpimAQTFya-H3f53m1p-xyiWnTu60Fv/preview"
+                    src="https://drive.google.com/file/d/1IrRN5DTtEOmnsuNIqSf6K_c4AsAXhDCV/preview"
                     allow="autoplay; fullscreen"
                     allowfullscreen>
                   </iframe>
                 </div>
-                <a class="video-link" href="https://drive.google.com/file/d/1HNpimAQTFya-H3f53m1p-xyiWnTu60Fv/view?usp=sharing" target="_blank">
+                <a class="video-link" href="https://drive.google.com/file/d/1IrRN5DTtEOmnsuNIqSf6K_c4AsAXhDCV/view?usp=sharing" target="_blank">
                   Abrir video en una pestaña nueva ↗
                 </a>
               </div>
@@ -579,23 +590,23 @@
                 <div class="gallery-grid">
                   <div class="gallery-item">
                     <img src="11.PNG" alt="11.PNG">
-                    <span class="gallery-caption">11. Base y Captura de Registros</span>
+                    <span class="gallery-caption">3.1 Fórmula Unificada de Ubicación</span>
                   </div>
                   <div class="gallery-item">
                     <img src="12.PNG" alt="12.PNG">
-                    <span class="gallery-caption">12. Validación de Coordenadas</span>
+                    <span class="gallery-caption">3.2 Desarrollo de Macros</span>
                   </div>
                   <div class="gallery-item">
                     <img src="13.PNG" alt="13.PNG">
-                    <span class="gallery-caption">13. Cruce con Puntos Maestros</span>
+                    <span class="gallery-caption">3.3 Macro de Latitud</span>
                   </div>
                   <div class="gallery-item">
                     <img src="14.PNG" alt="14.PNG">
-                    <span class="gallery-caption">14. Alertas y Desvíos</span>
+                    <span class="gallery-caption">3.4 Macro de Longitud</span>
                   </div>
                   <div class="gallery-item">
                     <img src="15.PNG" alt="15.PNG">
-                    <span class="gallery-caption">15. Reporte Consolidado</span>
+                    <span class="gallery-caption">3.5 Validación Final de Visitas</span>
                   </div>
                 </div>
               </div>
@@ -609,7 +620,7 @@
 
   <footer>
     <div class="container">
-      <p>Cinthia Libertad Talledo • Portafolio Profesional &amp; Datos</p>
+      <p>Cinthia Libertad Talledo • Portafolio Profesional </p>
     </div>
   </footer>
 
