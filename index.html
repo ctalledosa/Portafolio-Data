@@ -23,7 +23,6 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
 
     body {
@@ -33,10 +32,7 @@
       line-height: 1.6;
     }
 
-    .hero-brand {
-      position: relative;
-      margin-bottom: 1.75rem;
-    }
+    .hero-brand { position: relative; margin-bottom: 1.75rem; }
 
     .hero-name {
       display: block;
@@ -100,11 +96,7 @@
       overflow: hidden;
     }
 
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
 
     .ticker-full-wrap {
       width: 100%;
@@ -141,19 +133,14 @@
     }
 
     header p.subtitle {
-      max-width: 740px;
+      max-width: 760px;
       margin: 0 auto 2.5rem;
       font-size: 1.1rem;
       color: #cbd5e1;
       font-weight: 300;
     }
 
-    .hero-links {
-      display: flex;
-      justify-content: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
+    .hero-links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
 
     .btn {
       display: inline-flex;
@@ -179,13 +166,6 @@
       transform: translateY(-1px);
     }
 
-    .btn:active {
-      background-color: #c879dc;
-      border-color: #c879dc;
-      color: #ffffff;
-      transform: translateY(0);
-    }
-
     main { padding: 3rem 1.5rem 5rem; }
 
     .kpi-strip {
@@ -209,18 +189,14 @@
     }
 
     .kpi-number {
-      font-size: 1.85rem;
+      font-size: 1.75rem;
       font-weight: 700;
       color: #3730a3;
       display: block;
       margin-bottom: 0.25rem;
     }
 
-    .kpi-label {
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
+    .kpi-label { font-size: 0.88rem; color: var(--text-secondary); font-weight: 500; }
 
     .section-header { margin-bottom: 2rem; }
 
@@ -233,16 +209,9 @@
       margin-bottom: 0.4rem;
     }
 
-    .section-header p {
-      color: var(--text-secondary);
-      font-size: 1rem;
-    }
+    .section-header p { color: var(--text-secondary); font-size: 1rem; }
 
-    .cases-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
+    .cases-grid { display: flex; flex-direction: column; gap: 2rem; }
 
     .case-card {
       background-color: var(--surface-color);
@@ -297,18 +266,9 @@
       color: var(--text-primary);
     }
 
-    .case-summary {
-      color: var(--text-secondary);
-      margin-bottom: 1.25rem;
-      font-size: 0.98rem;
-    }
+    .case-summary { color: var(--text-secondary); margin-bottom: 1.25rem; font-size: 0.98rem; }
 
-    .tech-stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
+    .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
 
     .tech-tag {
       background-color: #f1f5f9;
@@ -320,10 +280,7 @@
       border: 1px solid #e2e8f0;
     }
 
-    details {
-      border-top: 1px solid var(--border);
-      padding-top: 1.25rem;
-    }
+    details { border-top: 1px solid var(--border); padding-top: 1.25rem; }
 
     summary {
       font-weight: 600;
@@ -337,12 +294,7 @@
     }
 
     summary::-webkit-details-marker { display: none; }
-
-    summary::after {
-      content: "↓";
-      transition: transform 0.2s ease;
-    }
-
+    summary::after { content: "↓"; transition: transform 0.2s ease; }
     details[open] summary::after { transform: rotate(180deg); }
 
     .case-details-body {
@@ -355,18 +307,13 @@
       line-height: 1.7;
     }
 
-    .detail-block h4 {
-      color: var(--text-primary);
-      font-size: 1.05rem;
-      margin-bottom: 0.45rem;
-    }
-
+    .detail-block h4 { color: var(--text-primary); font-size: 1.05rem; margin-bottom: 0.45rem; }
     .detail-block ul { padding-left: 1.25rem; }
     .detail-block li { margin-bottom: 0.45rem; }
 
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 1rem;
       margin-top: 0.75rem;
     }
@@ -378,7 +325,7 @@
       padding: 0.65rem;
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
+      gap: 0.45rem;
     }
 
     .gallery-item img {
@@ -390,35 +337,38 @@
       background-color: #ffffff;
     }
 
-    .gallery-caption {
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
+    .gallery-caption { font-size: 0.84rem; font-weight: 600; color: var(--text-primary); }
 
-    .gallery-note {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-    }
-
-    .pending-box {
-      background-color: #f8fafc;
-      border: 1px dashed #cbd5e1;
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
       border-radius: 10px;
-      padding: 1rem 1.25rem;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      background: #0f0c1b;
+      margin-top: 0.5rem;
     }
 
-    .evidence-link {
+    .video-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-link {
       display: inline-block;
-      margin-top: 0.6rem;
+      margin-top: 0.5rem;
       color: #3730a3;
       font-weight: 600;
+      font-size: 0.88rem;
       text-decoration: none;
     }
 
-    .evidence-link:hover { text-decoration: underline; }
+    .video-link:hover { text-decoration: underline; }
 
     footer {
       text-align: center;
@@ -440,10 +390,10 @@
   <header>
     <div class="ticker-full-wrap">
       <div class="ticker-track">
-        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
-        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
-        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
-        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Journeys &amp; NPS • Power BI &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Reclamos &amp; NPS • Power BI, Excel &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Reclamos &amp; NPS • Power BI, Excel &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Reclamos &amp; NPS • Power BI, Excel &amp; SQL •</span>
+        <span class="ticker-item">Experiencia del Cliente (CEX) • Analítica de Datos • Reclamos &amp; NPS • Power BI, Excel &amp; SQL •</span>
       </div>
     </div>
 
@@ -458,7 +408,7 @@
         <h1 class="hero-title">Analista de Experiencia del Cliente &amp; Datos</h1>
       </div>
       <p class="subtitle">
-        Enfoque en análisis de datos operativos, diseño de tableros de gestión en Power BI y Excel avanzado, mejora de journeys y generación de insights accionables para canales, reclamos, indicadores de experiencia y toma de decisiones.
+        Análisis de grandes volúmenes de datos, diseño de tableros de gestión y reportes ejecutivos en Power BI, Excel avanzado y SQL, identificación de fricción en journeys e insights accionables para canales, reclamos, NPS y áreas internas.
       </p>
       <div class="hero-links">
         <a href="#casos" class="btn">Ver Casos de Estudio</a>
@@ -472,137 +422,182 @@
     <section class="kpi-strip">
       <div class="kpi-card">
         <span class="kpi-number">25+</span>
-        <span class="kpi-label">Sedes y centros operativos monitoreados en BI</span>
+        <span class="kpi-label">Sedes y centros operativos monitoreados</span>
       </div>
       <div class="kpi-card">
         <span class="kpi-number">-95%</span>
         <span class="kpi-label">Reducción de tiempo en validación de datos</span>
       </div>
       <div class="kpi-card">
-        <span class="kpi-number">SQL · BI · Excel</span>
-        <span class="kpi-label">Modelado, tableros de gestión y reportes</span>
+        <span class="kpi-number">Power BI · SQL</span>
+        <span class="kpi-label">Tableros, reportes de gestión y análisis</span>
       </div>
     </section>
 
     <section id="casos">
       <div class="section-header">
-        <h2>Casos Orientados a Datos, Gestión y Experiencia</h2>
-        <p>Evidencias de consolidación de información multisede, tableros ejecutivos, reglas automatizadas y análisis de fricción operativa aplicables a gestión de reclamos, NPS, canales y journeys.</p>
+        <h2>Casos de Estudio</h2>
+        <p>Reportes de gestión, automatización de reglas de cálculo y validación de datos operativos orientados a toma de decisiones y mejora de experiencia.</p>
       </div>
 
       <div class="cases-grid">
 
-        <!-- CASO 1: CONTROL PRESUPUESTAL Y GASTOS (IMÁGENES 1 A 5 + 6) -->
+        <!-- CASO 1: CONTROL PRESUPUESTAL Y GASTOS (IMÁGENES 1 A 6) -->
         <article class="case-card">
           <div class="case-top">
-            <span class="case-category">Tableros de Gestión · BI &amp; Excel</span>
-            <span class="impact-pill">Reportes de gestión multisede</span>
+            <span class="case-category">Reportes de Gestión · Excel &amp; Power BI</span>
+            <span class="impact-pill">Control presupuestal y variaciones</span>
           </div>
-          <h3>Modelado y Tableros de Gestión para Control Presupuestal y Gastos</h3>
+          <h3>Control Presupuestal y Gastos</h3>
           <p class="case-summary">
-            Consolidación de información multi-fuente y construcción de reportes interactivos en Excel y Power BI para monitorear variaciones, centros operativos y tipos de servicio, facilitando el seguimiento ejecutivo y la detección de desvíos.
+            Consolidación de información multi-fuente y desarrollo de tableros de gestión en Excel y Power BI para analizar gastos, variaciones interanuales, dotación, prefacturas y distribución por centro operativo.
           </p>
           <div class="tech-stack">
-            <span class="tech-tag">Power BI</span>
             <span class="tech-tag">Excel Avanzado</span>
-            <span class="tech-tag">Tableros de Gestión</span>
+            <span class="tech-tag">Power BI</span>
+            <span class="tech-tag">Reportes de Gestión</span>
             <span class="tech-tag">Análisis de Variaciones</span>
           </div>
 
           <details open>
-            <summary>Ver detalle y capturas de los reportes de gestión (Imágenes 1 a 5)</summary>
+            <summary>Ver capturas del caso (Reportes de Gestión)</summary>
             <div class="case-details-body">
               <div class="detail-block">
-                <h4>Conexión con Experiencia del Cliente y Gestión de Datos</h4>
+                <h4>Aplicación a Experiencia del Cliente y Datos</h4>
                 <p>
-                  La misma disciplina de estructurar bases de datos dispersas, calcular variaciones periódicas y construir tableros claros para áreas usuarias aplica directamente al seguimiento de <strong>reclamos, NPS, tiempos de atención por canal y reportes de gestión/normativos</strong>, permitiendo que canales y áreas de soporte actúen sobre desvíos concretos.
+                  El modelado de bases operativas, seguimiento de variaciones periódicas y entrega de tableros ejecutivos a áreas internas se traslada directamente a la gestión de <strong>reclamos, NPS, indicadores por canal y reportes de gestión/normativos</strong> para detectar desvíos y oportunidades de mejora en el journey.
                 </p>
               </div>
-
-              <div class="detail-block">
-                <h4>Capturas de Reportes de Gestión</h4>
-                <div class="gallery-grid">
-                  <div class="gallery-item">
-                    <img src="img/1. Dash en Excel.PNG" alt="1. Dash en Excel - Reporte actualizado de gastos y personal">
-                    <span class="gallery-caption">1. Dashboard en Excel</span>
-                    <span class="gallery-note">Vista ejecutiva de variaciones, participación por centro operativo y evolución mensual.</span>
-                  </div>
-                  <div class="gallery-item">
-                    <img src="img/2. Comparativo en Excel.PNG" alt="2. Comparativo en Excel - Comparativo interanual con segmentadores">
-                    <span class="gallery-caption">2. Comparativo en Excel</span>
-                    <span class="gallery-note">Análisis comparativo por periodo, cliente, servicio y centro operativo.</span>
-                  </div>
-                  <div class="gallery-item">
-                    <img src="img/3. Gastos.PNG" alt="3. Reporte de Gestión en Power BI - Gastos y contribución">
-                    <span class="gallery-caption">3. Reporte de Gestión (Gastos - Power BI)</span>
-                    <span class="gallery-note">Segmentación dinámica por periodo, cliente, servicio y centro operativo.</span>
-                  </div>
-                  <div class="gallery-item">
-                    <img src="img/4. Variación de Gastos.PNG" alt="4. Variación de Gastos en Power BI">
-                    <span class="gallery-caption">4. Variación de Gastos (Power BI)</span>
-                    <span class="gallery-note">Seguimiento de variaciones porcentuales y montos comparativos por concepto.</span>
-                  </div>
-                  <div class="gallery-item">
-                    <img src="img/5. Personal.PNG" alt="5. Reporte de Gestión de Personal en Power BI">
-                    <span class="gallery-caption">5. Gestión de Personal y Nómina (Power BI)</span>
-                    <span class="gallery-note">Indicadores de dotación, distribución y evolución por sede y tipo de servicio.</span>
-                  </div>
+              <div class="gallery-grid">
+                <div class="gallery-item">
+                  <img src="1. Dash en Excel.PNG" alt="1. Dash en Excel">
+                  <span class="gallery-caption">1. Dash en Excel</span>
                 </div>
-                <p class="evidence-link">
-                  Nota: La imagen <em>6. Prefacturas.PNG</em> fue recibida en el adjunto; puedes integrarla en una pestaña o bloque adicional de detalle financiero/normativo si deseas mostrar el desglose de conceptos.
-                </p>
+                <div class="gallery-item">
+                  <img src="2. Comparativo en Excel.PNG" alt="2. Comparativo en Excel">
+                  <span class="gallery-caption">2. Comparativo en Excel</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="3. Gastos.PNG" alt="3. Gastos">
+                  <span class="gallery-caption">3. Gastos (Power BI)</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="4. Variación de Gastos.PNG" alt="4. Variación de Gastos">
+                  <span class="gallery-caption">4. Variación de Gastos (Power BI)</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="5. Personal.PNG" alt="5. Personal">
+                  <span class="gallery-caption">5. Personal (Power BI)</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="6. Prefacturas.PNG" alt="6. Prefacturas">
+                  <span class="gallery-caption">6. Prefacturas (Power BI)</span>
+                </div>
               </div>
             </div>
           </details>
         </article>
 
-        <!-- CASO 2: COMPENSACIÓN VARIABLE (IMÁGENES 7 A 10 PENDIENTES DE ADJUNTAR) -->
+        <!-- CASO 2: COMPENSACIÓN VARIABLE (IMÁGENES 7 A 10) -->
         <article class="case-card">
           <div class="case-top">
-            <span class="case-category">Analítica de Métricas &amp; Reglas</span>
-            <span class="impact-pill">Cálculo automatizado y trazable</span>
+            <span class="case-category">Reglas de Cálculo · Automatización</span>
+            <span class="impact-pill">Cálculo automatizado</span>
           </div>
           <h3>Sistema Automatizado de Cálculo de Compensación Variable</h3>
           <p class="case-summary">
-            Automatización de reglas de cálculo y cruce de indicadores individuales y por punto de venta, asegurando consistencia en métricas y trazabilidad de resultados.
+            Estructuración de bases y automatización de reglas de cálculo mediante tablas dinámicas y fórmulas avanzadas para evaluar indicadores individuales y por punto de venta con trazabilidad.
           </p>
           <div class="tech-stack">
-            <span class="tech-tag">Modelado de Reglas</span>
             <span class="tech-tag">Excel Avanzado</span>
+            <span class="tech-tag">Tablas Dinámicas</span>
+            <span class="tech-tag">Automatización</span>
             <span class="tech-tag">Gobierno de KPIs</span>
           </div>
 
-          <details>
-            <summary>Ver estado de evidencias (Imágenes 7 a 10)</summary>
+          <details open>
+            <summary>Ver capturas del caso</summary>
             <div class="case-details-body">
-              <div class="pending-box">
-                Las imágenes de la <strong>7 a la 10</strong> no llegaron adjuntas en este envío. Cuando las envíes, puedes guardarlas en <code>img/</code> y agregar sus etiquetas <code>&lt;img src="img/..."&gt;</code> dentro de este bloque.
+              <div class="gallery-grid">
+                <div class="gallery-item">
+                  <img src="7. Tablas Dinámicas.PNG" alt="7. Tablas Dinámicas">
+                  <span class="gallery-caption">7. Tablas Dinámicas</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="8.PNG" alt="8.PNG">
+                  <span class="gallery-caption">8. Estructura y Reglas de Cálculo</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="9.PNG" alt="9.PNG">
+                  <span class="gallery-caption">9. Consolidado de Indicadores</span>
+                </div>
+                <div class="gallery-item">
+                  <img src="10.PNG" alt="10.PNG">
+                  <span class="gallery-caption">10. Resultado y Control de Calidad</span>
+                </div>
               </div>
             </div>
           </details>
         </article>
 
-        <!-- CASO 3: GEOLOCALIZACIÓN (IMÁGENES 11 A 15 Y VIDEO PENDIENTES DE ADJUNTAR) -->
+        <!-- CASO 3: GEOLOCALIZACIÓN (IMÁGENES 11 A 15 + VIDEO) -->
         <article class="case-card">
           <div class="case-top">
-            <span class="case-category">Calidad de Datos &amp; Journeys en Campo</span>
+            <span class="case-category">Calidad de Datos · Operación en Campo</span>
             <span class="impact-pill">-95% tiempo de validación</span>
           </div>
-          <h3>Automatización de Validación de Geolocalización y Trazabilidad Operativa</h3>
+          <h3>Geolocalización y Trazabilidad Operativa</h3>
           <p class="case-summary">
-            Estandarización de registros y validación automatizada de coordenadas frente a bases maestras para reducir reprocesos y mejorar la confiabilidad de la información operativa.
+            Estandarización de registros y validación automatizada de coordenadas frente a bases maestras para reducir reprocesos y garantizar la confiabilidad de la información operativa.
           </p>
           <div class="tech-stack">
             <span class="tech-tag">Calidad de Datos</span>
+            <span class="tech-tag">Geolocalización</span>
             <span class="tech-tag">Automatización</span>
-            <span class="tech-tag">Trazabilidad Operativa</span>
+            <span class="tech-tag">Trazabilidad</span>
           </div>
 
-          <details>
-            <summary>Ver estado de evidencias (Imágenes 11 a 15 y video)</summary>
+          <details open>
+            <summary>Ver capturas y video demostrativo del caso</summary>
             <div class="case-details-body">
-              <div class="pending-box">
-                Las imágenes de la <strong>11 a la 15</strong> y el archivo de <strong>video</strong> no llegaron adjuntos en este envío. Una vez que los compartas, puedes subirlos a tu repositorio y enlazarlos aquí.
+              <div class="detail-block">
+                <h4>Video demostrativo del flujo de geolocalización</h4>
+                <div class="video-wrap">
+                  <iframe
+                    src="https://drive.google.com/file/d/1HNpimAQTFya-H3f53m1p-xyiWnTu60Fv/preview"
+                    allow="autoplay; fullscreen"
+                    allowfullscreen>
+                  </iframe>
+                </div>
+                <a class="video-link" href="https://drive.google.com/file/d/1HNpimAQTFya-H3f53m1p-xyiWnTu60Fv/view?usp=sharing" target="_blank">
+                  Abrir video en una pestaña nueva ↗
+                </a>
+              </div>
+
+              <div class="detail-block">
+                <h4>Capturas del caso</h4>
+                <div class="gallery-grid">
+                  <div class="gallery-item">
+                    <img src="11.PNG" alt="11.PNG">
+                    <span class="gallery-caption">11. Base y Captura de Registros</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="12.PNG" alt="12.PNG">
+                    <span class="gallery-caption">12. Validación de Coordenadas</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="13.PNG" alt="13.PNG">
+                    <span class="gallery-caption">13. Cruce con Puntos Maestros</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="14.PNG" alt="14.PNG">
+                    <span class="gallery-caption">14. Alertas y Desvíos</span>
+                  </div>
+                  <div class="gallery-item">
+                    <img src="15.PNG" alt="15.PNG">
+                    <span class="gallery-caption">15. Reporte Consolidado</span>
+                  </div>
+                </div>
               </div>
             </div>
           </details>
@@ -614,7 +609,7 @@
 
   <footer>
     <div class="container">
-      <p>Cinthia Libertad Talledo • Portafolio Analista de Experiencia del Cliente &amp; Datos</p>
+      <p>Cinthia Libertad Talledo • Portafolio Profesional &amp; Datos</p>
     </div>
   </footer>
 
