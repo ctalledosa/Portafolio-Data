@@ -1440,6 +1440,196 @@ ORDER BY reclamos DESC;</pre>
             </div>
           </details>
         </article>
+          <!-- CASO: AGENTE EN COPILOT STUDIO PARA SOPORTE OPERATIVO -->
+        <article class="case-card" id="caso-copilot">
+          <div class="case-top">
+            <span class="case-category">IA Generativa &amp; Operaciones</span>
+            <span class="impact-pill">-65% consultas repetitivas</span>
+          </div>
+          <h3>Agente en Copilot Studio para Mesa de Ayuda Operativa Multisede</h3>
+          <p class="case-summary">
+            Diseño e implementación de un agente conversacional en Microsoft Copilot Studio para resolver consultas frecuentes de procedimientos, políticas, estados y reportes operativos, escalando con contexto solo los casos complejos.
+          </p>
+          <div class="tech-stack">
+            <span class="tech-tag">Copilot Studio</span>
+            <span class="tech-tag">Automatización de Flujos</span>
+            <span class="tech-tag">Gestión de Procesos</span>
+            <span class="tech-tag">Soporte Operativo</span>
+          </div>
+
+          <details>
+            <summary>Ver detalle del caso de estudio</summary>
+            <div class="case-details-body">
+              <div class="detail-block">
+                <h4>1. Problema de Negocio</h4>
+                <p>
+                  Los equipos operativos y comerciales de distintas sedes dependían de una mesa de ayuda manual para resolver consultas recurrentes sobre reglas, procedimientos y seguimiento de incidencias, saturando al equipo de soporte y ralentizando la respuesta diaria.
+                </p>
+                <div class="chart-box" style="margin-top: 1.25rem;">
+                  <div class="chart-title">Situación Inicial: Mesa de Ayuda Manual y Saturada</div>
+                  <svg viewBox="0 0 760 250" width="100%" height="auto" style="max-width: 820px; display: block; margin: 0 auto;" aria-label="Situación inicial: sedes que dependen de una mesa de ayuda manual saturada">
+                    <rect x="10" y="10" width="740" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+                    <text x="28" y="34" fill="#1e1b4b" font-size="10.5" font-weight="700">Equipos operativos y comerciales por sede</text>
+
+                    <rect x="28" y="46" width="140" height="34" rx="6" fill="#e0e7ff" stroke="#3730a3"/><text x="98" y="67" fill="#1e1b4b" font-size="9.5" font-weight="700" text-anchor="middle">Sede Norte</text>
+                    <rect x="28" y="90" width="140" height="34" rx="6" fill="#e0e7ff" stroke="#3730a3"/><text x="98" y="111" fill="#1e1b4b" font-size="9.5" font-weight="700" text-anchor="middle">Sede Centro</text>
+                    <rect x="28" y="134" width="140" height="34" rx="6" fill="#e0e7ff" stroke="#3730a3"/><text x="98" y="155" fill="#1e1b4b" font-size="9.5" font-weight="700" text-anchor="middle">Sede Sur</text>
+                    <rect x="28" y="178" width="140" height="34" rx="6" fill="#e0e7ff" stroke="#3730a3"/><text x="98" y="199" fill="#1e1b4b" font-size="9.5" font-weight="700" text-anchor="middle">Sede Oriente</text>
+
+                    <line x1="168" y1="63" x2="268" y2="108" stroke="#64748b" stroke-width="1.5"/>
+                    <line x1="168" y1="107" x2="268" y2="120" stroke="#64748b" stroke-width="1.5"/>
+                    <line x1="168" y1="151" x2="268" y2="132" stroke="#64748b" stroke-width="1.5"/>
+                    <line x1="168" y1="195" x2="268" y2="144" stroke="#64748b" stroke-width="1.5"/>
+                    <polygon points="268,120 278,126 268,132" fill="#64748b"/>
+
+                    <rect x="280" y="60" width="190" height="130" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="375" y="84" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">Mesa de Ayuda Manual</text>
+                    <text x="375" y="99" fill="#64748b" font-size="8.5" text-anchor="middle">correos · chats · llamadas</text>
+                    <rect x="300" y="110" width="150" height="16" rx="4" fill="#ffffff" stroke="#cbd5e1"/><text x="375" y="122" fill="#52525b" font-size="8" text-anchor="middle">¿Cómo aplico esta regla?</text>
+                    <rect x="300" y="130" width="150" height="16" rx="4" fill="#ffffff" stroke="#cbd5e1"/><text x="375" y="142" fill="#52525b" font-size="8" text-anchor="middle">¿Estado de mi incidencia?</text>
+                    <rect x="300" y="150" width="150" height="16" rx="4" fill="#ffffff" stroke="#cbd5e1"/><text x="375" y="162" fill="#52525b" font-size="8" text-anchor="middle">¿Qué procedimiento sigo?</text>
+                    <rect x="333" y="172" width="84" height="14" rx="7" fill="#ffe4e6" stroke="#e11d48"/><text x="375" y="182" fill="#be123c" font-size="8" font-weight="700" text-anchor="middle">Cola saturada</text>
+
+                    <line x1="470" y1="125" x2="512" y2="125" stroke="#e11d48" stroke-width="2"/>
+                    <polygon points="512,119 524,125 512,131" fill="#e11d48"/>
+
+                    <rect x="526" y="60" width="206" height="130" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"/>
+                    <text x="629" y="84" fill="#be123c" font-size="11" font-weight="700" text-anchor="middle">Respuesta diaria ralentizada</text>
+                    <g fill="#881337" font-size="9">
+                      <text x="544" y="112">• Consultas recurrentes sin filtro</text>
+                      <text x="544" y="132">• Equipo de soporte saturado</text>
+                      <text x="544" y="152">• Criterios distintos entre sedes</text>
+                      <text x="544" y="172">• Tiempo perdido en seguimiento</text>
+                    </g>
+
+                    <text x="375" y="226" fill="#64748b" font-size="8.5" text-anchor="middle">Consultas frecuentes: reglas · procedimientos · seguimiento de incidencias</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>2. Enfoque y Solución Técnica</h4>
+                <ul>
+                  <li><strong>Conocimiento oficial centralizado:</strong> Conexión del agente a documentación operativa vigente y guías paso a paso para entregar respuestas consistentes.</li>
+                  <li><strong>Flujos conversacionales y escalamiento:</strong> Atención inmediata en autoservicio para casos estándar y derivación con contexto hacia el equipo responsable cuando se requiere intervención humana.</li>
+                  <li><strong>Mejora continua con uso real:</strong> Revisión periódica de consultas no resueltas y retroalimentación de usuarios para refinar instrucciones y ampliar la cobertura.</li>
+                </ul>
+                <div class="chart-box" style="margin-top: 1.25rem;">
+                  <div class="chart-title">Arquitectura y Flujo del Agente (Autoservicio, Escalamiento y Mejora Continua)</div>
+                  <svg viewBox="0 0 760 300" width="100%" height="auto" style="max-width: 820px; display: block; margin: 0 auto;" aria-label="Arquitectura y flujo del agente en Copilot Studio con escalamiento y mejora continua">
+                    <rect x="10" y="10" width="740" height="280" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+
+                    <rect x="28" y="30" width="116" height="56" rx="8" fill="#e0e7ff" stroke="#3730a3"/>
+                    <text x="86" y="54" fill="#1e1b4b" font-size="10" font-weight="700" text-anchor="middle">Usuario en sede</text>
+                    <text x="86" y="69" fill="#3730a3" font-size="8.5" text-anchor="middle">consulta por Teams</text>
+
+                    <line x1="144" y1="58" x2="186" y2="58" stroke="#3730a3" stroke-width="2"/>
+                    <polygon points="184,52 196,58 184,64" fill="#3730a3"/>
+
+                    <rect x="198" y="20" width="166" height="76" rx="10" fill="#f3e8ff" stroke="#c026d3" stroke-width="1.8"/>
+                    <text x="281" y="48" fill="#86198f" font-size="11" font-weight="700" text-anchor="middle">Agente Copilot Studio</text>
+                    <text x="281" y="64" fill="#52525b" font-size="8.5" text-anchor="middle">Flujos conversacionales</text>
+                    <text x="281" y="78" fill="#52525b" font-size="8.5" text-anchor="middle">y reglas de escalamiento</text>
+
+                    <line x1="364" y1="58" x2="408" y2="58" stroke="#3730a3" stroke-width="2"/>
+                    <polygon points="376,52 366,58 376,64" fill="#3730a3"/>
+                    <polygon points="406,52 418,58 406,64" fill="#3730a3"/>
+
+                    <rect x="420" y="20" width="150" height="76" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/>
+                    <text x="495" y="44" fill="#1e1b4b" font-size="10.5" font-weight="700" text-anchor="middle">Conocimiento oficial</text>
+                    <text x="495" y="60" fill="#3730a3" font-size="8.5" text-anchor="middle">Documentación operativa vigente</text>
+                    <text x="495" y="74" fill="#3730a3" font-size="8.5" text-anchor="middle">Guías paso a paso</text>
+                    <text x="495" y="88" fill="#64748b" font-size="8" text-anchor="middle">SharePoint</text>
+
+                    <line x1="281" y1="96" x2="281" y2="126" stroke="#3730a3" stroke-width="2"/>
+                    <polygon points="275,124 281,136 287,124" fill="#3730a3"/>
+
+                    <polygon points="281,138 345,172 281,206 217,172" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+                    <text x="281" y="170" fill="#b45309" font-size="9.5" font-weight="700" text-anchor="middle">¿Caso</text>
+                    <text x="281" y="182" fill="#b45309" font-size="9.5" font-weight="700" text-anchor="middle">estándar?</text>
+
+                    <polyline points="217,172 118,172 118,226" fill="none" stroke="#059669" stroke-width="2"/>
+                    <polygon points="112,224 118,236 124,224" fill="#059669"/>
+                    <text x="168" y="166" fill="#065f46" font-size="9" font-weight="700" text-anchor="middle">Sí</text>
+
+                    <polyline points="345,172 432,172 432,226" fill="none" stroke="#c026d3" stroke-width="2"/>
+                    <polygon points="426,224 432,236 438,224" fill="#c026d3"/>
+                    <text x="390" y="166" fill="#86198f" font-size="9" font-weight="700" text-anchor="middle">No</text>
+
+                    <rect x="22" y="238" width="192" height="44" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+                    <text x="118" y="257" fill="#065f46" font-size="9.5" font-weight="700" text-anchor="middle">Respuesta inmediata en autoservicio</text>
+                    <text x="118" y="272" fill="#065f46" font-size="8.5" text-anchor="middle">con criterio uniforme entre sedes</text>
+
+                    <rect x="326" y="238" width="212" height="44" rx="8" fill="#f3e8ff" stroke="#c026d3" stroke-width="1.5"/>
+                    <text x="432" y="257" fill="#86198f" font-size="9.5" font-weight="700" text-anchor="middle">Escalamiento con contexto</text>
+                    <text x="432" y="272" fill="#86198f" font-size="8.5" text-anchor="middle">al equipo responsable (intervención humana)</text>
+
+                    <rect x="580" y="120" width="160" height="162" rx="10" fill="#1e1b4b"/>
+                    <text x="660" y="142" fill="#d896e8" font-size="10.5" font-weight="700" text-anchor="middle">Mejora continua</text>
+                    <g fill="#ffffff" font-size="8.8">
+                      <text x="594" y="170">• Consultas no resueltas</text>
+                      <text x="594" y="192">• Feedback de usuarios</text>
+                      <text x="594" y="214">• Ajuste de instrucciones</text>
+                      <text x="594" y="236">• Ampliación de cobertura</text>
+                    </g>
+                    <text x="660" y="268" fill="#cbd5e1" font-size="8" font-style="italic" text-anchor="middle">Revisión periódica con uso real</text>
+
+                    <line x1="538" y1="260" x2="578" y2="260" stroke="#c026d3" stroke-width="1.8" stroke-dasharray="4,3"/>
+                    <polygon points="576,255 586,260 576,265" fill="#c026d3"/>
+                    <polyline points="660,120 660,58 572,58" fill="none" stroke="#c026d3" stroke-width="1.8" stroke-dasharray="4,3"/>
+                    <polygon points="574,53 564,58 574,63" fill="#c026d3"/>
+                    <text x="668" y="92" fill="#86198f" font-size="8" font-weight="700">actualiza el conocimiento</text>
+                  </svg>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>3. Impacto</h4>
+                <p>
+                  Respuesta inmediata para consultas habituales, reducción estimada del 60% al 70% en consultas repetitivas de primer nivel y mayor uniformidad en la aplicación de criterios entre sedes.
+                </p>
+                <div class="chart-box" style="margin-top: 1.25rem;">
+                  <div class="chart-title">Impacto del Agente en la Atención de Consultas</div>
+                  <svg viewBox="0 0 760 270" width="100%" height="auto" style="max-width: 820px; display: block; margin: 0 auto;" aria-label="Impacto del agente: reducción de consultas repetitivas, respuesta inmediata y uniformidad de criterios">
+                    <rect x="10" y="10" width="740" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+
+                    <rect x="28" y="24" width="228" height="72" rx="8" fill="#e0e7ff" stroke="#c7d2fe"/>
+                    <text x="142" y="58" fill="#4f46e5" font-size="24" font-weight="700" text-anchor="middle">-65%</text>
+                    <text x="142" y="80" fill="#1e1b4b" font-size="9" text-anchor="middle">Consultas repetitivas de primer nivel</text>
+                    <text x="142" y="91" fill="#52525b" font-size="8" text-anchor="middle">(estimado entre 60% y 70%)</text>
+
+                    <rect x="266" y="24" width="228" height="72" rx="8" fill="#e0e7ff" stroke="#c7d2fe"/>
+                    <text x="380" y="58" fill="#3730a3" font-size="22" font-weight="700" text-anchor="middle">Inmediata</text>
+                    <text x="380" y="80" fill="#1e1b4b" font-size="9" text-anchor="middle">Respuesta a consultas habituales</text>
+                    <text x="380" y="91" fill="#52525b" font-size="8" text-anchor="middle">en autoservicio, sin esperar a soporte</text>
+
+                    <rect x="504" y="24" width="228" height="72" rx="8" fill="#e0e7ff" stroke="#c7d2fe"/>
+                    <text x="618" y="58" fill="#86198f" font-size="22" font-weight="700" text-anchor="middle">1 criterio</text>
+                    <text x="618" y="80" fill="#1e1b4b" font-size="9" text-anchor="middle">Aplicación uniforme de reglas</text>
+                    <text x="618" y="91" fill="#52525b" font-size="8" text-anchor="middle">entre todas las sedes</text>
+
+                    <text x="28" y="126" fill="#1e1b4b" font-size="10" font-weight="700">Consultas repetitivas atendidas por soporte (índice, base 100)</text>
+                    <g font-size="9" fill="#52525b">
+                      <text x="28" y="156">Antes (mesa manual)</text>
+                      <rect x="150" y="144" width="320" height="16" rx="3" fill="#94a3b8"/><text x="478" y="156" fill="#64748b" font-weight="700">100</text>
+                      <text x="28" y="188">Después (con agente)</text>
+                      <rect x="150" y="176" width="112" height="16" rx="3" fill="#4f46e5"/><text x="270" y="188" fill="#1e1b4b" font-weight="700">~35</text>
+                    </g>
+                    <line x1="150" y1="134" x2="150" y2="204" stroke="#cbd5e1"/>
+                    <text x="150" y="222" fill="#64748b" font-size="8.5">Referencia ilustrativa de una reducción estimada del 65%.</text>
+
+                    <rect x="530" y="112" width="202" height="122" rx="10" fill="#1e1b4b"/>
+                    <text x="631" y="134" fill="#d896e8" font-size="10.5" font-weight="700" text-anchor="middle">Qué cambia para el equipo</text>
+                    <g fill="#ffffff" font-size="8.8">
+                      <text x="544" y="160">• Soporte se enfoca en casos complejos</text>
+                      <text x="544" y="182">• Escalamientos llegan con contexto</text>
+                      <text x="544" y="204">• Menos seguimiento manual diario</text>
+                      <text x="544" y="224">• Cobertura que crece con el uso</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </details>
+        </article>
 
         <!-- CASO 3: AUTOMATIZACIÓN DE GEOLOCALIZACIÓN -->
         <article class="case-card">
