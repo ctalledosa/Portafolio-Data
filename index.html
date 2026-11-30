@@ -392,6 +392,10 @@ pre{background:#1e1b4b;color:#e0e7ff;padding:1rem;border-radius:8px;overflow-x:a
 .article-card{background:var(--surface-color);border:1px solid var(--border);border-radius:14px;padding:2rem;box-shadow:var(--shadow);margin-bottom:1.5rem}
 .article-card h3{font-family:var(--font-display);font-size:1.3rem;font-weight:800;margin:.6rem 0}
 .article-card p{color:var(--text-secondary);margin-top:.75rem;font-size:.96rem}
+    .kpi-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; }
+.kpi-card { flex: 0 0 calc((100% - 5rem) / 5); }
+@media (max-width: 900px) { .kpi-card { flex-basis: calc((100% - 1.25rem) / 2); } }
+@media (max-width: 520px) { .kpi-card { flex-basis: 100%; } }
   </style>
 </head>
 <body>
@@ -429,19 +433,15 @@ pre{background:#1e1b4b;color:#e0e7ff;padding:1rem;border-radius:8px;overflow-x:a
 
   <main class="container">
     <section class="kpi-strip">
-      <div class="kpi-card">
-        <span class="kpi-number">25+</span>
-        <span class="kpi-label">Sedes y centros operativos monitoreados</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-number">-95%</span>
-        <span class="kpi-label">Reducción de tiempo en validación de datos</span>
-      </div>
-      <div class="kpi-card">
-        <span class="kpi-number">Power BI · SQL</span>
-        <span class="kpi-label">Tableros, reportes de gestión y análisis</span>
-      </div>
-    </section>
+  <div class="kpi-card"><span class="kpi-number">-95%</span><span class="kpi-label">Reducción de tiempo en validación de geolocalización</span></div>
+  <div class="kpi-card"><span class="kpi-number">-83%</span><span class="kpi-label">Implementación de planogramas en tienda (de 6 a 1 día)</span></div>
+  <div class="kpi-card"><span class="kpi-number">-44%</span><span class="kpi-label">Ciclo del servicio al cliente (de 9 a 5 días)</span></div>
+  <div class="kpi-card"><span class="kpi-number">-60%</span><span class="kpi-label">Consultas repetitivas de estado del servicio</span></div>
+  <div class="kpi-card"><span class="kpi-number">100%</span><span class="kpi-label">Adopción de la app en tiendas (desde 68% en piloto)</span></div>
+  <div class="kpi-card"><span class="kpi-number">+8 pp</span><span class="kpi-label">CSAT en góndola (de 76% a 84%)</span></div>
+  <div class="kpi-card"><span class="kpi-number">25+</span><span class="kpi-label">Centros operativos integrados en modelos BI</span></div>
+  <div class="kpi-card"><span class="kpi-number">100%</span><span class="kpi-label">Automatización en cálculo de pagos variables</span></div>
+</section>
 
     <section id="casos">
       <div class="section-header">
