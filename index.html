@@ -396,9 +396,108 @@ pre{background:#1e1b4b;color:#e0e7ff;padding:1rem;border-radius:8px;overflow-x:a
 .kpi-card { flex: 0 0 calc((100% - 5rem) / 5); }
 @media (max-width: 900px) { .kpi-card { flex-basis: calc((100% - 1.25rem) / 2); } }
 @media (max-width: 520px) { .kpi-card { flex-basis: 100%; } }
+    
+    /* Widget flotante de WhatsApp */
+    .whatsapp-widget {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .whatsapp-trigger-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .whatsapp-popup {
+      background-color: #ffffff;
+      color: #18181b;
+      padding: 10px 14px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+      font-size: 0.88rem;
+      font-weight: 600;
+      position: relative;
+      animation: pulse-popup 3s infinite ease-in-out;
+      border: 1px solid #e4e4e7;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .whatsapp-popup::after {
+      content: '';
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-width: 6px 0 6px 6px;
+      border-style: solid;
+      border-color: transparent transparent transparent #ffffff;
+    }
+
+    .whatsapp-btn {
+      background-color: #25d366;
+      color: #ffffff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.08);
+      background-color: #20ba5a;
+    }
+
+    .whatsapp-btn svg { width: 30px; height: 30px; fill: #ffffff; }
+
+    @keyframes pulse-popup {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      background-color: var(--surface-color);
+    }
+
+    .kpi-card:hover { transform: translateY(-2px); }
+    .case-card { scroll-margin-top: 1.5rem; }
+
+    @media (max-width: 900px) {
+      .kpi-card { flex: 0 0 calc((100% - 2 * var(--kpi-gap)) / 3); }
+    }
+
+    @media (max-width: 640px) {
+      .kpi-card { flex: 0 0 calc((100% - var(--kpi-gap)) / 2); }
+      .kpi-strip { margin-top: -4rem; }
+      .case-card { padding: 1.5rem; }
+      .whatsapp-popup { display: none; }
+    }
+
   </style>
 </head>
 <body>
+
+  
 
   <header>
     <div class="ticker-full-wrap">
